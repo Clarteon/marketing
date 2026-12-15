@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "clarteon": {
+      "source": {
+        "source": "github",
+        "repo": "Clarteon/brand"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "clarteon-brand@clarteon": true
+  }
+}

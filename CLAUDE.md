@@ -79,6 +79,7 @@ CI and releases call the organization-wide reusable workflows in `Clarteon/.gith
 
 - `clarteon-foundation`: repo, tooling, env scheme, CI, preview deploys
 - `clarteon-design-system`: brand tokens and shared components
+- `clarteon-brand` (plugin from the private `Clarteon/brand` repo, offered on first launch by `.claude/settings.json`): brand rules for documents, proposals, decks and artifacts outside the site
 - `clarteon-build-page`: build a page from the sitemap
 - `clarteon-lead-and-email`: project brief form, lead saving and email
 - `clarteon-booking`: Google Calendar booking with Meet
